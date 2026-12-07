@@ -1,0 +1,6 @@
+{
+  "name": "LiterasiKita - Sosial Media Literasi Sekolah",
+  "description": "Platform sosial media literasi sekolah interaktif untuk berbagi karya kreatif siswa, ulasan buku, tantangan membaca, dan katalog perpustakaan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
